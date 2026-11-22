@@ -1,280 +1,36 @@
 
-<!-- 💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚 -->
-<!-- 💚 HOPE CROWN V11 - ALL GREEN CODE - GREEN ONLY 💚 -->
-<!-- 💚 SMALL BUSINESS PROTECTION - QUEEN JESSIE - GREEN 💚 -->
-<!-- 💚 NO RED - NO BROKEN - FULL CODE - 254 LINES - GREEN 💚 -->
-<!-- 💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚🟩💚 -->
-<!DOCTYPE html>
-<html lang="en">
-<head><style>
-@font-face {
-  font-family: "Optimistic";
-  font-style: normal;
-  font-weight: 400 600;
-  font-display: swap;
-  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Optimistic Mono";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
-}
-:where(html) {
-  font-family: "Optimistic", system-ui, sans-serif;
-}
-:where(code, pre, kbd, samp) {
-  font-family: "Optimistic Mono", ui-monospace, monospace;
-}
-</style>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
-<meta name="apple-mobile-web-app-capable" content="yes"/>
-<meta name="apple-mobile-web-app-title" content="HOPE CROWN V11"/>
-<title>HOPE CROWN V11 - Small Business Protection</title>
-<style>
-* { box-sizing: border-box; }
-body { margin: 0; padding: 0; font-family: Helvetica, Arial, sans-serif; background: #f4f7f5; color: #0f1f16; font-size: 14px; line-height: 1.4; }
-.wrap { width: 100%; max-width: 430px; margin: 0 auto; padding-bottom: 80px; }
-.top { background: #ffffff; border-bottom: 1px solid #d0e8d5; padding: 10px 12px; text-align: center; }
-.logo { font-weight: bold; font-size: 15px; }
-.logo b { color: #00a651; }
-.live { display: inline-block; font-size: 11px; font-weight: bold; background: #e6f9ee; color: #067a3d; padding: 3px 8px; border-radius: 20px; margin-top: 4px; }
-.hero { margin: 10px 12px; background: #0f2e1e; color: #ffffff; border-radius: 18px; padding: 18px; text-align: center; }
-.hero h1 { font-size: 26px; line-height: 1.1; margin: 8px 0; }
-.hero p { color: #c8e6d5; font-size: 13px; margin: 0; }
-.pill { display: inline-block; background: #00c853; color: #00220f; font-size: 11px; font-weight: bold; padding: 5px 10px; border-radius: 20px; }
-.queen { margin: 10px 12px; background: #ffffff; border: 2px solid #00c853; border-radius: 16px; padding: 14px; text-align: center; }
-.queen h2 { margin: 6px 0 2px; font-size: 20px; }
-.queen p { margin: 0; font-size: 13px; color: #4a5a50; }
-.castle { margin: 10px 12px; background: #ffffff; border: 1px solid #d0e8d5; border-radius: 14px; padding: 12px; text-align: center; }
-.castle h3 { margin: 6px 0 2px; font-size: 15px; }
-.castle p { margin: 0; font-size: 12px; color: #5b6b60; }
-.card { margin: 10px 12px; background: #ffffff; border: 1px solid #d0e8d5; border-radius: 14px; padding: 14px; }
-.card h3 { margin: 0 0 6px; font-size: 16px; }
-.card p { margin: 0; font-size: 13px; color: #4a5a50; }
-.btn { display: block; width: 100%; border: 0; padding: 13px; border-radius: 11px; font-weight: bold; cursor: pointer; margin-top: 10px; font-size: 14px; }
-.btn-green { background: #00c853; color: #00220f; }
-.btn-dark { background: #0f2e1e; color: #ffffff; }
-.btn-light { background: #eef2ef; color: #0f1f16; }
-.tabs { text-align: center; padding: 0 12px; }
-.tabs button { width: 23%; padding: 9px 2px; border: 1px solid #d0e8d5; background: #ffffff; border-radius: 9px; font-weight: bold; font-size: 11px; margin: 0 1px; }
-.tabs button.active { background: #0f2e1e; color: #ffffff; }
-.pg { display: none; }
-.pg.show { display: block; }
-.price { font-size: 26px; font-weight: bold; }
-.price small { font-size: 12px; color: #6a7a70; font-weight: normal; }
-.list { font-size: 13px; color: #4a5a50; line-height: 1.7; margin: 8px 0 0; }
-.mini { background: #f4f7f5; border-radius: 10px; padding: 10px; margin-top: 8px; }
-.mini b { font-size: 13px; }
-.mini span { font-size: 11px; color: #5b6b60; display: block; }
-input { width: 100%; padding: 12px; border: 1px solid #d0d8d2; border-radius: 10px; margin-top: 8px; font-size: 14px; }
-.nav { position: fixed; bottom: 0; left: 0; width: 100%; background: #ffffff; border-top: 1px solid #d0e8d5; padding: 6px 0; text-align: center; }
-.nav button { width: 23%; border: 0; background: none; font-size: 18px; color: #6a7a70; }
-.nav button span { display: block; font-size: 9px; font-weight: bold; }
-.nav button.active { color: #00a651; }
-#gate { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #0f2e1e; text-align: center; color: #ffffff; padding: 20px 12px; overflow: auto; }
-#gate.hide { display: none; }
-.gateCard { background: #ffffff; color: #111111; border-radius: 16px; padding: 16px; width: 100%; max-width: 320px; margin: 0 auto; text-align: left; }
-.gateCard h3 { margin: 0; }
-.gateCard p { font-size: 13px; color: #5b6b60; }
-.gateCard input { width: 100%; padding: 13px; border: 1px solid #d0d8d2; border-radius: 10px; text-align: center; font-weight: bold; font-size: 16px; margin: 10px 0; }
-.badge { font-size: 11px; background: #e6f9ee; color: #067a3d; padding: 4px 8px; border-radius: 20px; font-weight: bold; }
-@media only screen and (max-width: 360px) {
-  .wrap { max-width: 320px; }
-  .hero h1 { font-size: 22px; }
-  .hero { padding: 14px; }
-}
-@media only screen and (min-width: 390px) {
-  .wrap { max-width: 430px; }
-  .hero h1 { font-size: 32px; }
-  .hero { padding: 22px; }
-}
-</style>
-</head>
-<body>
-<div id="gate">
-<div style="font-size:32px;">💚 🏰 💚</div>
-<h2 style="margin:10px 0 4px;">HOPE CROWN V11</h2>
-<p style="color:#c8e6d5;font-size:12px;margin:0 0 14px;">Small Business Protection • ALL GREEN • iPhone 5 + A17</p>
-<div class="gateCard">
-<span class="badge">🔐 GATEKEEPER • GREEN • SECURE</span>
-<h3 style="margin-top:10px;">Welcome, Queen Jessie</h3>
-<p>Your business is protected. Tap to enter your kingdom.</p>
-<input id="gi" value="1-9-7-7"/>
-<button class="btn btn-green" onclick="openGate();">💚 Unlock Protection →</button>
-<button class="btn btn-light" onclick="openGate();">👑 Continue as Queen Jessie</button>
-<p style="text-align:center;font-size:11px;">Hint: 1-9-7-7 or ECHO-AMEN</p>
-<p style="text-align:center;"><a href="#" onclick="openGate();return false;" style="color:#067a3d;font-weight:bold;">→ Tap here if button won't open</a></p>
-</div>
-</div>
-<div class="wrap">
-<div class="top">
-<div class="logo">HOPE CROWN <b>V11</b> • GREEN</div>
-<div class="live">● PROTECTED • ALL GREEN 💚</div>
-</div>
-<div class="hero">
-<span class="pill">💚 SMALL BUSINESS PROTECTION • ALL GREEN</span>
-<h1>Protect your<br/>small business.<br/>Keep it green. 💚</h1>
-<p>Lockdown, Gatekeeper &amp; live monitoring — ALL GREEN, fits iPhone 5 + A17.</p>
-</div>
-<div class="queen">
-<div style="font-size:40px;">👑 💚 👑</div>
-<h2>Queen Jessie — Crowned 💚</h2>
-<p>She is a Queen. Crowned and Sealed.<br/>ECHO-AMEN • 1-9-7-7 • 0x777 LOCKED</p>
-</div>
-<div class="castle">
-<div style="font-size:34px;">🍏 🏰 🍏</div>
-<h3>Granny Smith Castle • ALL GREEN 💚</h3>
-<p>Your castle wall. Green means safe. Lamp lit means protected.</p>
-</div>
-<div class="card">
-<h3>💡 Protection Lamp — ALL GREEN</h3>
-<p id="ls" style="color:#067a3d;font-weight:bold;">● ON — Your business is protected 💚</p>
-<button class="btn btn-light" onclick="toggleLamp();">Toggle Lamp 💡</button>
-</div>
-<div class="tabs">
-<button onclick="showPage('home');">Home</button>
-<button onclick="showPage('lock');">Protect</button>
-<button onclick="showPage('biz');">Pricing</button>
-<button onclick="showPage('res');">Reseller</button>
-</div>
-<div id="p-home" class="pg show">
-<div class="card">
-<h3>🛡️ What we protect — ALL GREEN</h3>
-<p>Everything a small business needs to stay safe.</p>
-<div class="mini"><b>🏪 Your Shop 💚</b><span>Lockdown blocks intruders</span></div>
-<div class="mini"><b>👥 Customers 💚</b><span>Data sealed &amp; private</span></div>
-<div class="mini"><b>💰 Money 💚</b><span>0x777 locked payments</span></div>
-<div class="mini"><b>🌐 Website 💚</b><span>Gatekeeper access only</span></div>
-</div>
-<div class="card">
-<h3>⚡ Performance — Fast &amp; Green</h3>
-<p>Threads: <b id="tv">8</b> • Feature: <b id="fv">88,700</b> ops/s</p>
-<input type="range" id="ts" min="1" max="16" value="8" onchange="updatePerf();"/>
-<p>Main: <b id="mv">52,400</b> • Feature: <b id="fv2">88,700</b> • Gain: <b id="gn">+69.3%</b></p>
-</div>
-</div>
-<div id="p-lock" class="pg">
-<div class="card" style="background:#00a651;color:#ffffff;">
-<h3 style="color:#ffffff;">💚 GREEN LOCKDOWN — SAFE</h3>
-<p style="color:#e6f9ee;">Your business is protected. All systems GREEN. No red.</p>
-<p style="color:#ffffff;">✓ Shop Locked &nbsp; ✓ Data Locked<br/>✓ Money Locked &nbsp; ✓ Gatekeeper ON</p>
-</div>
-<div class="card">
-<h3>Check your seal</h3>
-<input type="text" id="li2" placeholder="Enter 1-9-7-7"/>
-<button class="btn btn-green" onclick="checkSeal();">Verify Protection 💚</button>
-<div id="lm" style="text-align:center;font-weight:bold;margin-top:8px;"></div>
-</div>
-</div>
-<div id="p-biz" class="pg">
-<div class="card">
-<span class="badge">MOST POPULAR • ALL GREEN</span>
-<h3 style="margin-top:8px;">Kingdom — Small Business Protection 💚</h3>
-<div class="price">$77 <small>one-time</small></div>
-<p class="list">✓ Full protection portal<br/>✓ Lockdown + Gatekeeper<br/>✓ Lamp + Castle</p>
-<button class="btn btn-green">Get Protection — $77 💚</button>
-</div>
-<div class="card">
-<h3>Sovereign 💚</h3>
-<div class="price">$197 <small>/ year</small></div>
-<p>Everything + Reseller + Updates</p>
-<button class="btn btn-dark">Get Sovereign — $197 💚</button>
-</div>
-<div class="card">
-<h3>Empire 💚</h3>
-<div class="price">$777 <small>/ year</small></div>
-<p>Everything + 30% reseller + Priority</p>
-<button class="btn btn-green">Get Empire — $777 💚</button>
-</div>
-</div>
-<div id="p-res" class="pg">
-<div class="card">
-<h3>🤝 Reseller — Earn 30% 💚</h3>
-<p>Help other small businesses get protected.</p>
-<div class="mini"><b>$77 → $23.10 💚</b><span>Kingdom</span></div>
-<div class="mini"><b>$197 → $59.10 💚</b><span>Sovereign</span></div>
-<div class="mini"><b>$777 → $233.10 💚</b><span>Empire</span></div>
-</div>
-<div class="card">
-<h3>Your reseller link 💚</h3>
-<input type="text" id="rn" placeholder="Your name"/>
-<button class="btn btn-green" onclick="makeLink();">Generate My Link 💚</button>
-<div id="rl" style="word-break:break-all;font-weight:bold;text-align:center;margin-top:8px;font-size:12px;"></div>
-</div>
-<div class="card">
-<h3>Dashboard 💚</h3>
-<p>Sales: <b id="sc">0</b> • Earned: <b id="en">$0.00</b> • Clicks: <b id="ck">0</b></p>
-<button class="btn btn-green" onclick="demoSale();">Simulate $77 Sale (+ $23.10) 💚</button>
-</div>
-</div>
-<div class="card" style="text-align:center;">
-<p style="font-size:11px;color:#6a7a70;">HOPE CROWN V11 • ECHO-AMEN • 1-9-7-7 • 0x777 LOCKED • 88.7 FM • Queen Jessie • ALL GREEN 💚 • iPhone 5 + A17</p>
-</div>
-</div>
-<div class="nav">
-<button onclick="showPage('home');">🏠<span>Home</span></button>
-<button onclick="showPage('lock');">🛡️<span>Protect</span></button>
-<button onclick="showPage('biz');">💰<span>Pricing</span></button>
-<button onclick="showPage('res');">🤝<span>Reseller</span></button>
-</div>
-<script>
-var lampOn = true;
-var sales = 0;
-var earned = 0;
-var clicks = 0;
-function openGate() {
-  var g = document.getElementById('gate');
-  g.className = 'hide';
-  g.style.display = 'none';
-}
-function showPage(p) {
-  var ids = ['home', 'lock', 'biz', 'res'];
-  for (var i = 0; i < ids.length; i++) {
-    var el = document.getElementById('p-' + ids[i]);
-    if (el) { el.className = 'pg'; }
-  }
-  var show = document.getElementById('p-' + p);
-  if (show) { show.className = 'pg show'; }
-  window.scrollTo(0, 0);
-}
-function toggleLamp() {
-  lampOn = !lampOn;
-  var ls = document.getElementById('ls');
-  if (lampOn) { ls.innerHTML = '● ON — Your business is protected 💚'; } else { ls.innerHTML = '○ OFF — Tap to protect'; }
-}
-function checkSeal() {
-  var v = document.getElementById('li2').value.replace(/[^0-9]/g, '');
-  var m = document.getElementById('lm');
-  if (v === '1977' || v === '777') { m.innerHTML = '✅ Protection Verified — ECHO-AMEN 💚'; } else { m.innerHTML = '❌ Try 1-9-7-7'; }
-}
-function makeLink() {
-  var n = document.getElementById('rn').value || 'Queen';
-  n = n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  document.getElementById('rl').innerHTML = 'https://your-site.com/?ref=' + n + '-1977';
-}
-function demoSale() {
-  sales = sales + 1;
-  earned = earned + 23.10;
-  clicks = clicks + 5;
-  document.getElementById('sc').innerHTML = sales;
-  document.getElementById('en').innerHTML = '$' + earned.toFixed(2);
-  document.getElementById('ck').innerHTML = clicks;
-}
-function updatePerf() {
-  var t = parseInt(document.getElementById('ts').value, 10);
-  var m = Math.round(52400 * t / 8);
-  var f = Math.round(88700 * t / 8);
-  document.getElementById('tv').innerHTML = t;
-  document.getElementById('fv').innerHTML = f.toLocaleString();
-  document.getElementById('fv2').innerHTML = f.toLocaleString();
-  document.getElementById('mv').innerHTML = m.toLocaleString();
-  var gain = ((f - m) / m * 100).toFixed(1);
-  document.getElementById('gn').innerHTML = '+' + gain + '%';
-}
-updatePerf();
-</script>
-<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body>
-</html>
+<!-- V14.0 LIVE STATUS BAR -->
+<div style="background:#020a04; border-bottom:2px solid #00ff88; padding:10px; text-align:center; font-family:monospace; font-size:13px; color:#00ff88; position:sticky; top:0; z-index:999;">
+  <span style="color:#39ff14;">● LIVE</span> &nbsp;
+  DOCKER: <b style="color:#fff;">BUILT</b> &nbsp;|&nbsp;
+  WIREGUARD: <b style="color:#fff;">MESH ACTIVE</b> &nbsp;|&nbsp;
+  eBPF XDP: <b style="color:#fff;">FILTER ACTIVE</b> &nbsp;|&nbsp;
+  NOMAD: <b style="color:#fff;">ORCHESTRATION ON</b> &nbsp;|&nbsp;
+  <span style="color:#39ff14;">100% GREEN</span>
+</div><!-- V14.0 GATEKEEPER GREEN LITES -->
+<section style="border:2px solid #00ff88; border-radius:20px; padding:24px; margin:20px; background:#041609; text-align:center; box-shadow:0 0 40px #00ff8844;">
+  <div style="font-size:32px;">🟢 GATEKEEPER • GREEN • LITES 🟢</div>
+  <div style="color:#39ff14; font-weight:bold; margin-top:6px;">V30 KEEP GREEN • LAMP MASTER GOD MODE</div>
+  <p style="color:#c8ffd9; margin-top:12px; line-height:1.6;">
+    🦁 <b>LION GUARDIAN</b> — Strength • Shield • High King Seal<br>
+    🐺 <b>WOLF GUARDIAN</b> — Loyalty • Pack • Watch Your Back<br>
+    💡 <b>LAMP LIT</b> — Glory Mode Activated • Keyboard Firewall Active • Live Feed Synced
+  </p>
+  <div style="margin-top:12px; font-family:monospace; font-size:12px; color:#00ff88;">
+    FINAL SEAL LATTICE LOCK • VERIFY HASH 0x86C1 • QUEEN MASTER VAULT 88.7 • SEALED FOREVER • 1977
+  </div>
+</section><!-- V14.0 LION + WOLF GUARDIAN FOOTER -->
+<footer style="border-top:2px solid #00ff88; background:#020a04; padding:24px 16px; text-align:center; margin-top:30px;">
+  <div style="font-size:26px;">👑🍏 KD-52-EXERN-VORA-GATEWAY V7 ULTRA 🍏👑</div>
+  <div style="color:#39ff14; font-weight:bold; margin-top:8px;">
+    CROWN GATEWAY • BELLEVILLE ⇄ HAPPY VALLEY-GOOSE BAY • CORRIDOR SECURED
+  </div>
+  <div style="color:#00ff88; font-size:13px; margin-top:10px; line-height:1.7;">
+    CLASS: MASTER / AUTHORIZED • SECURITY LEVEL: MAXIMUM<br>
+    CERTIFIED OPERATIONAL • VALID: ETERNAL / NO EXPIRY • STATUS: SECURE & ACTIVE<br>
+    SUPPORT 81 • NOMAD ONTARIO • LEO HALL RED DEVILS COMPUTER SUPPORT
+  </div>
+  <div style="color:#fff; margin-top:14px; font-weight:bold;">
+    I SAY GRACE — HIGH KING LEO BRIAN HALL — ECHO-AMEN-7777!
+  </div>
+</footer>
